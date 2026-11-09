@@ -15,7 +15,6 @@ class UserSeeder extends Seeder
             [
                 'id_level' => 1,
                 'name' => 'Administrator',
-                'email_verified_at' => now(),
                 'password' => Hash::make('12345'),
             ]
         );

@@ -30,8 +30,6 @@ class UserController extends Controller
             'no_telp' => 'required|string|max:30',
             'perusahaan_instansi' => 'nullable|string|max:100',
             'divisi_jabatan' => 'nullable|string|max:100',
-            'provinsi' => 'required|string|max:100',
-            'kota_kabupaten' => 'required|string|max:100',
             'password' => 'required',
             'id_level' => 'required|exists:level,id_level'
         ]);
@@ -43,9 +41,6 @@ class UserController extends Controller
             'no_telp' => $request->no_telp,
             'perusahaan_instansi' => $request->perusahaan_instansi,
             'divisi_jabatan' => $request->divisi_jabatan,
-            'provinsi' => $request->provinsi,
-            'kota_kabupaten' => $request->kota_kabupaten,
-            'lokasi_kota' => trim($request->provinsi . ', ' . $request->kota_kabupaten, ', '),
             'password' => $request->password,
             'id_level' => $request->id_level,
         ]);
@@ -76,8 +71,6 @@ class UserController extends Controller
             'no_telp' => 'required|string|max:30',
             'perusahaan_instansi' => 'nullable|string|max:100',
             'divisi_jabatan' => 'nullable|string|max:100',
-            'provinsi' => 'required|string|max:100',
-            'kota_kabupaten' => 'required|string|max:100',
         ]);
 
         $user->update([
@@ -85,9 +78,6 @@ class UserController extends Controller
             'no_telp' => $request->no_telp,
             'perusahaan_instansi' => $request->perusahaan_instansi,
             'divisi_jabatan' => $request->divisi_jabatan,
-            'provinsi' => $request->provinsi,
-            'kota_kabupaten' => $request->kota_kabupaten,
-            'lokasi_kota' => trim($request->provinsi . ', ' . $request->kota_kabupaten, ', '),
         ]);
 
         return redirect()->route('profile.index')
@@ -112,8 +102,6 @@ class UserController extends Controller
             'no_telp' => 'required|string|max:30',
             'perusahaan_instansi' => 'nullable|string|max:100',
             'divisi_jabatan' => 'nullable|string|max:100',
-            'provinsi' => 'required|string|max:100',
-            'kota_kabupaten' => 'required|string|max:100',
             'id_level' => 'required|exists:level,id_level'
         ]);
 
@@ -123,9 +111,6 @@ class UserController extends Controller
             'no_telp' => $request->no_telp,
             'perusahaan_instansi' => $request->perusahaan_instansi,
             'divisi_jabatan' => $request->divisi_jabatan,
-            'provinsi' => $request->provinsi,
-            'kota_kabupaten' => $request->kota_kabupaten,
-            'lokasi_kota' => trim($request->provinsi . ', ' . $request->kota_kabupaten, ', '),
             'id_level' => $request->id_level
         ];
 

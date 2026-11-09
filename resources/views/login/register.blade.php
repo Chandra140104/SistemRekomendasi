@@ -424,29 +424,6 @@
                 </div>
               </div>
 
-              <div class="row register-inline-row">
-                <div class="col-md-6">
-                  <div class="input-group mb-3">
-                    <input type="text" name="provinsi" class="form-control" placeholder="Provinsi" value="{{ old('provinsi') }}" required>
-                    <div class="input-group-append">
-                      <div class="input-group-text">
-                        <span class="fas fa-map"></span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="col-md-6">
-                  <div class="input-group mb-3">
-                    <input type="text" name="kota_kabupaten" class="form-control" placeholder="Kota / Kabupaten" value="{{ old('kota_kabupaten') }}" required>
-                    <div class="input-group-append">
-                      <div class="input-group-text">
-                        <span class="fas fa-map-marker-alt"></span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
 
               <div class="input-group mb-3">
                 <input type="password" name="password" class="form-control" placeholder="Password" required>

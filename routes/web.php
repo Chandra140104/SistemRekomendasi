@@ -104,8 +104,6 @@ Route::post('/register', function (Request $request) {
         'no_telp' => 'required|string|max:30',
         'perusahaan_instansi' => 'nullable|string|max:100',
         'divisi_jabatan' => 'nullable|string|max:100',
-        'provinsi' => 'required|string|max:100',
-        'kota_kabupaten' => 'required|string|max:100',
         'password' => 'required|confirmed|min:3'
     ]);
 
@@ -115,9 +113,6 @@ Route::post('/register', function (Request $request) {
         'no_telp' => $request->no_telp,
         'perusahaan_instansi' => $request->perusahaan_instansi,
         'divisi_jabatan' => $request->divisi_jabatan,
-        'provinsi' => $request->provinsi,
-        'kota_kabupaten' => $request->kota_kabupaten,
-        'lokasi_kota' => trim($request->provinsi . ', ' . $request->kota_kabupaten, ', '),
         'password' => Hash::make($request->password),
         'id_level' => 2
     ]);

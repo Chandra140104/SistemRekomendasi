@@ -35,7 +35,7 @@ Tabel 6.2 menampilkan skenario pengujian *black box testing* pada halaman penggu
 
 | No | Pengujian | *Test Case* | Data Masukan | Hasil yang Diharapkan | Hasil Pengujian | Status |
 |:--:|:---|:---|:---|:---|:---|:--:|
-| 1 | Tambah data pengguna | - Klik menu pengguna<br>- Klik tombol "tambah +"<br>- Memasukkan nama, *email*, no. telp, perusahaan, divisi, provinsi, kota, *password*, dan level<br>- Klik tombol "Simpan" | Nama, *email*, no. telp, *password*, level | Data pengguna berhasil ditambahkan | Berhasil menambahkan data pengguna | Sesuai |
+| 1 | Tambah data pengguna | - Klik menu pengguna<br>- Klik tombol "tambah +"<br>- Memasukkan nama, *email*, no. telp, perusahaan, divisi, *password*, dan level<br>- Klik tombol "Simpan" | Nama, *email*, no. telp, *password*, level | Data pengguna berhasil ditambahkan | Berhasil menambahkan data pengguna | Sesuai |
 | 2 | Ubah data pengguna | - Klik menu pengguna<br>- Klik tombol "ubah" pada pengguna yang akan diubah<br>- Memasukkan nama atau *email* atau *password* atau level yang akan diubah<br>- Klik tombol "Simpan" | Nama, *email*, no. telp, *password*, level | Data pengguna berhasil diubah | Berhasil mengubah data pengguna | Sesuai |
 | 3 | Hapus data pengguna | - Klik menu pengguna<br>- Klik tombol "hapus"<br>- Memilih pengguna yang akan dihapus | - | Data pengguna berhasil dihapus | Berhasil menghapus data pengguna | Sesuai |
 | 4 | Pencarian data pengguna | - Klik menu pengguna<br>- Memasukkan nama pengguna yang akan dicari<br>- Klik tombol "cari" | Nama pengguna | Data pengguna berhasil ditampilkan | Berhasil menampilkan data pengguna | Sesuai |

@@ -33,7 +33,7 @@ Tabel 6.9 menampilkan skenario pengujian *black box testing* pada halaman regist
 
 | No | Pengujian | *Test Case* | Data Masukan | Hasil yang Diharapkan | Hasil Pengujian | Status |
 |:--:|:---|:---|:---|:---|:---|:--:|
-| 1 | Registrasi | - Klik menu registrasi<br>- Mengisi seluruh kolom formulir registrasi dengan data yang valid<br>- Klik tombol "Daftar" | Nama, *email*, no. telp, perusahaan, divisi, provinsi, kota, *password* | Data berhasil tersimpan dan menampilkan notifikasi registrasi berhasil | Berhasil menampilkan notifikasi registrasi berhasil | Sesuai |
+| 1 | Registrasi | - Klik menu registrasi<br>- Mengisi seluruh kolom formulir registrasi dengan data yang valid<br>- Klik tombol "Daftar" | Nama, *email*, no. telp, perusahaan, divisi, *password* | Data berhasil tersimpan dan menampilkan notifikasi registrasi berhasil | Berhasil menampilkan notifikasi registrasi berhasil | Sesuai |
 | 2 | Registrasi | - Klik menu registrasi<br>- Mengisi kolom *email* dengan *email* yang sudah terdaftar<br>- Klik tombol "Daftar" | *Email* yang sudah terdaftar | Registrasi gagal dan menampilkan pesan bahwa *email* sudah digunakan | Menampilkan pesan *email* sudah terdaftar | Sesuai |
 | 3 | Registrasi | - Klik menu registrasi<br>- Mengisi kolom *password* dan konfirmasi *password* dengan nilai yang tidak sama<br>- Klik tombol "Daftar" | *Password* dan konfirmasi *password* | Registrasi gagal dan menampilkan pesan konfirmasi *password* tidak cocok | Menampilkan pesan konfirmasi *password* tidak cocok | Sesuai |
 | 4 | Registrasi | - Klik menu registrasi<br>- Mengosongkan salah satu kolom yang wajib diisi<br>- Klik tombol "Daftar" | Kolom nama/*email* dikosongkan | Registrasi gagal dan menampilkan pesan peringatan bahwa kolom wajib diisi | Menampilkan pesan kolom wajib diisi | Sesuai |
@@ -74,7 +74,7 @@ Tabel 6.12 menampilkan skenario pengujian *black box testing* pada halaman profi
 
 | No | Pengujian | *Test Case* | Data Masukan | Hasil yang Diharapkan | Hasil Pengujian | Status |
 |:--:|:---|:---|:---|:---|:---|:--:|
-| 1 | Ubah data profil | - Klik menu profil<br>- Mengubah data profil yang diinginkan seperti nama, no. telp, perusahaan, divisi, provinsi, atau kota<br>- Klik tombol "Perbarui" | Nama, no. telp, perusahaan, divisi, provinsi, kota | Data profil berhasil diubah dan menampilkan notifikasi perubahan berhasil | Berhasil mengubah data profil | Sesuai |
+| 1 | Ubah data profil | - Klik menu profil<br>- Mengubah data profil yang diinginkan seperti nama, no. telp, perusahaan, divisi, atau jabatan<br>- Klik tombol "Perbarui" | Nama, no. telp, perusahaan, divisi, divisi | Data profil berhasil diubah dan menampilkan notifikasi perubahan berhasil | Berhasil mengubah data profil | Sesuai |
 | 2 | Ubah data profil | - Klik menu profil<br>- Mengosongkan kolom nama atau no. telp yang wajib diisi<br>- Klik tombol "Perbarui" | Kolom nama/no. telp dikosongkan | Perubahan data profil gagal dan menampilkan pesan peringatan bahwa kolom wajib diisi | Menampilkan pesan kolom wajib diisi | Sesuai |
 
 ---

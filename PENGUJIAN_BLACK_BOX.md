@@ -19,7 +19,7 @@
 
 | No | Pengujian | Test Case | Data Masukan | Hasil yang Diharapkan |
 |:---:|:---|:---|:---|:---|
-| 1 | Registrasi | - Klik menu registrasi<br>- Mengisi seluruh kolom formulir registrasi dengan data yang valid<br>- Klik tombol "Daftar" | Nama, *email*, no. telp, perusahaan, divisi, provinsi, kota, *password* | Data berhasil tersimpan dan menampilkan notifikasi registrasi berhasil |
+| 1 | Registrasi | - Klik menu registrasi<br>- Mengisi seluruh kolom formulir registrasi dengan data yang valid<br>- Klik tombol "Daftar" | Nama, *email*, no. telp, perusahaan, divisi, *password* | Data berhasil tersimpan dan menampilkan notifikasi registrasi berhasil |
 | 2 | Registrasi | - Klik menu registrasi<br>- Mengisi kolom *email* dengan *email* yang sudah terdaftar<br>- Klik tombol "Daftar" | *Email* yang sudah terdaftar | Registrasi gagal dan menampilkan pesan bahwa *email* sudah digunakan |
 | 3 | Registrasi | - Klik menu registrasi<br>- Mengisi kolom *password* dan konfirmasi *password* dengan nilai yang tidak sama<br>- Klik tombol "Daftar" | *Password* dan konfirmasi *password* | Registrasi gagal dan menampilkan pesan konfirmasi *password* tidak cocok |
 | 4 | Registrasi | - Klik menu registrasi<br>- Mengosongkan salah satu kolom yang wajib diisi<br>- Klik tombol "Daftar" | Kolom nama/email dikosongkan | Registrasi gagal dan menampilkan pesan peringatan bahwa kolom wajib diisi |
@@ -85,7 +85,7 @@
 
 | No | Pengujian | Test Case | Data Masukan | Hasil yang Diharapkan |
 |:---:|:---|:---|:---|:---|
-| 1 | Tambah data pengguna | - Klik menu pengguna<br>- Klik tombol "Tambah"<br>- Memasukkan nama, *email*, no. telp, perusahaan, divisi, provinsi, kota, *password*, dan level<br>- Klik tombol "Simpan" | Nama, *email*, no. telp, *password*, level | Data pengguna berhasil ditambahkan |
+| 1 | Tambah data pengguna | - Klik menu pengguna<br>- Klik tombol "Tambah"<br>- Memasukkan nama, *email*, no. telp, perusahaan, divisi, *password*, dan level<br>- Klik tombol "Simpan" | Nama, *email*, no. telp, *password*, level | Data pengguna berhasil ditambahkan |
 | 2 | Tambah data pengguna | - Klik menu pengguna<br>- Klik tombol "Tambah"<br>- Mengosongkan salah satu kolom yang wajib diisi<br>- Klik tombol "Simpan" | Kolom nama/*email* dikosongkan | Data gagal ditambahkan dan menampilkan pesan bahwa kolom wajib diisi |
 | 3 | Ubah data pengguna | - Klik menu pengguna<br>- Klik tombol "Ubah" pada pengguna yang akan diubah<br>- Memasukkan nama atau *email* atau no. telp atau level yang akan diubah<br>- Klik tombol "Simpan" | Nama, *email*, no. telp, level | Data pengguna berhasil diubah |
 | 4 | Hapus data pengguna | - Klik menu pengguna<br>- Klik tombol "Hapus" pada pengguna yang akan dihapus<br>- Memilih pengguna yang akan dihapus | - | Data pengguna berhasil dihapus |
@@ -124,6 +124,6 @@
 
 | No | Pengujian | Test Case | Data Masukan | Hasil yang Diharapkan |
 |:---:|:---|:---|:---|:---|
-| 1 | Ubah data profil | - Klik menu profil<br>- Mengubah data profil yang diinginkan (nama, no. telp, dsb)<br>- Klik tombol "Perbarui" | Nama, no. telp, perusahaan, divisi, provinsi, kota | Data profil berhasil diubah |
+| 1 | Ubah data profil | - Klik menu profil<br>- Mengubah data profil yang diinginkan (nama, no. telp, dsb)<br>- Klik tombol "Perbarui" | Nama, no. telp, perusahaan, divisi, divisi | Data profil berhasil diubah |
 | 2 | Ubah *password* | - Klik menu profil<br>- Memasukkan *password* lama yang benar<br>- Memasukkan *password* baru dan konfirmasi *password* baru<br>- Klik tombol "Perbarui" | *Password* lama, *password* baru, konfirmasi *password* | *Password* berhasil diubah dan pengguna dapat masuk menggunakan *password* baru |
 | 3 | Ubah *password* | - Klik menu profil<br>- Memasukkan *password* lama yang salah<br>- Memasukkan *password* baru dan konfirmasi *password* baru<br>- Klik tombol "Perbarui" | *Password* lama yang salah | *Password* gagal diubah dan menampilkan pesan bahwa *password* lama tidak sesuai |

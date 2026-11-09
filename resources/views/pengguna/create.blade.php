@@ -104,42 +104,6 @@
                   value="{{ old('divisi_jabatan') }}">
               </div>
 
-              <div class="row">
-                <div class="col-md-6">
-                  <div class="form-group">
-                    <label>Provinsi</label>
-                    <input
-                      type="text"
-                      name="provinsi"
-                      class="form-control"
-                      value="{{ old('provinsi') }}"
-                      required>
-                  </div>
-                </div>
-
-                <div class="col-md-6">
-                  <div class="form-group">
-                    <label>Kota / Kabupaten</label>
-                    <input
-                      type="text"
-                      name="kota_kabupaten"
-                      class="form-control"
-                      value="{{ old('kota_kabupaten') }}"
-                      required>
-                  </div>
-                </div>
-              </div>
-
-              <div class="form-group">
-                <label>Lokasi Kota</label>
-                <input
-                  type="text"
-                  class="form-control"
-                  value="{{ old('lokasi_kota') }}"
-                  placeholder="Akan terbentuk otomatis dari Provinsi dan Kota / Kabupaten"
-                  readonly>
-                <small class="text-muted">Field ini tersimpan otomatis ke kolom <code>lokasi_kota</code>.</small>
-              </div>
 
               <!-- PASSWORD -->
               <div class="form-group">

@@ -131,15 +131,6 @@
                 <li class="list-group-item">
                   <b>Divisi / Jabatan</b> <span class="float-right">{{ $user->divisi_jabatan ?? '-' }}</span>
                 </li>
-                <li class="list-group-item">
-                  <b>Provinsi</b> <span class="float-right">{{ $user->provinsi ?? '-' }}</span>
-                </li>
-                <li class="list-group-item">
-                  <b>Kota / Kabupaten</b> <span class="float-right">{{ $user->kota_kabupaten ?? '-' }}</span>
-                </li>
-                <li class="list-group-item">
-                  <b>Lokasi Kota</b> <span class="float-right">{{ $user->lokasi_kota ?? '-' }}</span>
-                </li>
               </ul>
             </div>
           </div>
@@ -212,34 +203,6 @@
                   >
                 </div>
 
-                <div class="row">
-                  <div class="col-md-6">
-                    <div class="form-group">
-                      <label for="provinsi">Provinsi</label>
-                      <input
-                        type="text"
-                        id="provinsi"
-                        name="provinsi"
-                        class="form-control"
-                        value="{{ old('provinsi', $user->provinsi) }}"
-                        required
-                      >
-                    </div>
-                  </div>
-                  <div class="col-md-6">
-                    <div class="form-group">
-                      <label for="kota_kabupaten">Kota / Kabupaten</label>
-                      <input
-                        type="text"
-                        id="kota_kabupaten"
-                        name="kota_kabupaten"
-                        class="form-control"
-                        value="{{ old('kota_kabupaten', $user->kota_kabupaten) }}"
-                        required
-                      >
-                    </div>
-                  </div>
-                </div>
 
                 <div class="form-group mb-0">
                   <label>Email</label>
