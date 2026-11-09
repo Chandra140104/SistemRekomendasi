@@ -467,7 +467,7 @@
 
             <div class="hasil-rekomendasi-score">
               <span class="hasil-rekomendasi-score-label">Kecocokan</span>
-              <span class="hasil-rekomendasi-score-value">{{ number_format($item['score'], 4) }}</span>
+              <span class="hasil-rekomendasi-score-value">{{ number_format($item['score'] * 100, 2) }}%</span>
             </div>
           </div>
 
@@ -497,14 +497,6 @@
               <span class="hasil-rekomendasi-label">Kebutuhan</span>
               <span class="hasil-rekomendasi-value">{{ $item['produk']->kelebihan }}</span>
             </div>
-            <div class="hasil-rekomendasi-field">
-              <span class="hasil-rekomendasi-label">Perhitungan</span>
-              <span class="hasil-rekomendasi-value">n = {{ $item['n'] }}, bi = {{ $item['bi'] }}, bj = {{ $item['bj'] }}</span>
-            </div>
-            <div class="hasil-rekomendasi-field">
-              <span class="hasil-rekomendasi-label">Rumus</span>
-              <span class="hasil-rekomendasi-value">Sim = 2 x {{ $item['n'] }} / ({{ $item['bi'] }} + {{ $item['bj'] }})</span>
-            </div>
           </div>
         </div>
 
@@ -519,7 +511,7 @@
             data-lokasi="{{ $item['produk']->lokasi_penggunaan }}"
             data-kelebihan="{{ $item['produk']->kelebihan }}"
             data-ranking="{{ $item['ranking'] }}"
-            data-score="{{ number_format($item['score'], 4) }}">
+            data-score="{{ number_format($item['score'] * 100, 2) }}%">
             <i class="fas fa-eye mr-1"></i> Lihat Detail
           </button>
         </div>
@@ -528,7 +520,7 @@
     </div>
     @else
     <div class="alert alert-warning mb-0">
-      Tidak ada produk dengan nilai kecocokan minimal {{ number_format($threshold ?? 0.5, 4) }}.
+      Tidak ada produk dengan nilai kecocokan minimal {{ number_format(($threshold ?? 0.5) * 100, 0) }}%.
       Silakan ubah pilihan kebutuhan produk untuk mendapatkan rekomendasi.
     </div>
     @endif

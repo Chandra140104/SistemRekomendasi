@@ -191,7 +191,6 @@
                   <th>Lokasi Penggunaan</th>
                   <th>Kebutuhan</th>
                   <th>Kecocokan</th>
-                  <th>Perhitungan</th>
                   <th>Aksi</th>
                 </tr>
               </thead>
@@ -204,17 +203,7 @@
                   <td>{{ $item['produk']->sub_kategori }}</td>
                   <td>{{ $item['produk']->lokasi_penggunaan }}</td>
                   <td>{{ $item['produk']->kelebihan }}</td>
-                  <td><span class="badge badge-success">{{ number_format($item['score'], 4) }}</span></td>
-                  <td>
-                    <div class="small text-muted">
-                      n = {{ $item['n'] }},
-                      bi = {{ $item['bi'] }},
-                      bj = {{ $item['bj'] }}
-                    </div>
-                    <div class="small mt-1">
-                      Sim = 2 x {{ $item['n'] }} / ({{ $item['bi'] }} + {{ $item['bj'] }})
-                    </div>
-                  </td>
+                  <td><span class="badge badge-success">{{ number_format($item['score'] * 100, 2) }}%</span></td>
                   <td>
                     <button class="btn btn-detail-hasil btn-sm"
                       data-toggle="modal"
@@ -226,7 +215,7 @@
                       data-lokasi="{{ $item['produk']->lokasi_penggunaan }}"
                       data-kelebihan="{{ $item['produk']->kelebihan }}"
                       data-ranking="{{ $item['ranking'] }}"
-                      data-score="{{ number_format($item['score'], 4) }}">
+                      data-score="{{ number_format($item['score'] * 100, 2) }}%">
                       <i class="fas fa-eye"></i>
                     </button>
                   </td>
@@ -237,7 +226,7 @@
           </div>
           @else
           <div class="alert alert-warning mb-0">
-            Tidak ada produk dengan nilai kecocokan minimal {{ number_format($threshold, 4) }}.
+            Tidak ada produk dengan nilai kecocokan minimal {{ number_format(($threshold ?? 0.5) * 100, 0) }}%.
           </div>
           @endif
         </div>
