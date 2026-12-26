@@ -87,6 +87,12 @@ class LokasiPenggunaanController extends Controller
     public function destroy($id)
     {
         $lokasiPenggunaan = LokasiPenggunaan::findOrFail($id);
+
+        if ($lokasiPenggunaan->produk()->exists()) {
+            return redirect()->route('lokasi-penggunaan.index')
+                ->with('error', 'Lokasi penggunaan tidak dapat dihapus karena masih digunakan oleh produk.');
+        }
+
         $lokasiPenggunaan->delete();
 
         return redirect()->route('lokasi-penggunaan.index')

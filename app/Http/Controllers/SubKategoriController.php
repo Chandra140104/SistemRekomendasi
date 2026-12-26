@@ -87,6 +87,12 @@ class SubKategoriController extends Controller
     public function destroy($id)
     {
         $subKategori = SubKategori::findOrFail($id);
+
+        if ($subKategori->produk()->exists()) {
+            return redirect()->route('sub-kategori.index')
+                ->with('error', 'Sub kategori tidak dapat dihapus karena masih digunakan oleh produk.');
+        }
+
         $subKategori->delete();
 
         return redirect()->route('sub-kategori.index')

@@ -138,7 +138,17 @@ $(document).on('click', '.btn-delete', function () {
 Swal.fire({
   icon: 'success',
   title: 'Berhasil',
-  text: '{{ session('success') }}'
+  text: @json(session('success'))
+});
+</script>
+@endif
+
+@if(session('error'))
+<script>
+Swal.fire({
+  icon: 'error',
+  title: 'Gagal',
+  text: @json(session('error'))
 });
 </script>
 @endif

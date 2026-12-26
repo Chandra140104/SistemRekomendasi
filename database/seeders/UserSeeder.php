@@ -11,7 +11,7 @@ class UserSeeder extends Seeder
     public function run(): void
     {
         DB::table('users')->updateOrInsert(
-            ['email' => 'admin@gmail.com'],
+            ['email' => 'primantararekomendasi@gmail.com'],
             [
                 'id_level' => 1,
                 'name' => 'Administrator',

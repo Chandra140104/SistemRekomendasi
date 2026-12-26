@@ -87,6 +87,12 @@ class KebutuhanController extends Controller
     public function destroy($id)
     {
         $kebutuhan = Kebutuhan::findOrFail($id);
+
+        if ($kebutuhan->produk()->exists()) {
+            return redirect()->route('kebutuhan.index')
+                ->with('error', 'Kebutuhan tidak dapat dihapus karena masih digunakan oleh produk.');
+        }
+
         $kebutuhan->delete();
 
         return redirect()->route('kebutuhan.index')
